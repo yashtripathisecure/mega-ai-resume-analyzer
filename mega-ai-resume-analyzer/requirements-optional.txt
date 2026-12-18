@@ -1,5 +1,0 @@
-# Install these for the full AI experience (all features fall back gracefully without them)
-sentence-transformers      # semantic resume <-> job matching
-spacy                      # named entity recognition  (then: python -m spacy download en_core_web_sm)
-pytesseract                # OCR for scanned PDFs (also install the Tesseract app)
-pdf2image                  # needed by OCR (also install Poppler)
